@@ -8,9 +8,7 @@ please help us improve it via [CK mailing list](https://groups.google.com/forum/
 
 * Introduction
  * Developer website: [dividiti](http://dividiti.com)
- * [Collective Knowledge documentation](http://github.com/ctuning/ck/wiki)
- * [Collective Knowledge website](http://cKnowledge.org)
- * [Collective Knowledge public repo](http://cKnowledge.org/repo)
+ * Collective knowledge: [website](http://cKnowledge.org), [documentation](http://github.com/ctuning/ck/wiki), [public repo](http://cKnowledge.org/repo)
 
 * [[Installation|CK-Caffe installation]]
 
