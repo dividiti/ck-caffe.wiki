@@ -1,8 +1,8 @@
 CK-Caffe Documentation
 ======================
 
-This framework and documentation is continuously updated - 
-please help us improve it via [CK mailing list](https://groups.google.com/forum/#!forum/collective-knowledge)
+_This framework and documentation is continuously updated - _
+_please help us improve it via [CK mailing list](https://groups.google.com/forum/#!forum/collective-knowledge)_
 
 * [Latest with latest news](http://cknowledge.org Collective Knowledge website)
 
