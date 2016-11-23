@@ -1,6 +1,8 @@
-=== CK-Caffe Documentation ===
+CK-Caffe Documentation
+======================
 
-''This documentation is continuously updated - please help us improve it via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!''
+This framework and documentation is continuously updated - 
+please help us improve it via [CK mailing list](https://groups.google.com/forum/#!forum/collective-knowledge)
 
 * [Latest with latest news](http://cknowledge.org Collective Knowledge website)
 
