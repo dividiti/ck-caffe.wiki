@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-# Installing CK-Caffe (on desktop)
+# Installing CK-Caffe
 
 Before installing CK-Caffe on the target system, several libraries and programs
 should be installed. So far, instructions for the following Linux flavours are
@@ -87,6 +87,11 @@ gollop](https://books.google.co.uk/books?isbn=0224046918) as follows:
     libopencv-dev
 # pip install \
     protobuf
+```
+**NB**: On NVIDIA's Tegra platform, install OpenCV either via [JetPack](https://developer.nvidia.com/embedded/jetpack) or something like:
+```
+# apt install \
+    libopencv4tegra-dev
 ```
 
 ### [Ubuntu] Installing optional dependencies
@@ -360,43 +365,34 @@ V1.8.2dev
 
 ## Building Caffe for Android
 
-CK automates building of workflows and packages 
-(high-level version of CMake but in Python and with JSON API).
-We provided all packages needed to build Caffe for Android
-(used in our above Android application to crowd-benchmark
+CK automates building of workflows and packages (like CMake but written in Python and driven via a JSON API).
+We have provided all packages needed to build Caffe for Android (e.g. used in our [Android demo application](https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments) to crowd-benchmark
 and crowd-tune Caffe across diverse hardware).
 
-CK supports both Google or CrystaX Android NDK which you need 
-to download and unzip in your home directory 
-to be able to compile Caffe for Android:
+CK supports both the [Google NDK](https://developer.android.com/ndk/index.html) and the [CrystaX NDK](https://www.crystax.net/en/android/ndk) which you need  to download and unzip in your home directory.
 
-* https://developer.android.com/ndk/index.html
-* https://www.crystax.net/en/android/ndk
-
-Normally, you should be able to build CPU-version of Caffe via CK 
-targeting ARM64 in one click:
+Normally, you should be able to build the CPU version of Caffe for ARM64 using a single CK command:
 ```
 $ ck install package:lib-caffe-bvlc-master-cpu-android --target_os=android21-arm64
 ```
 
 You can target older version of ARM or other micro-architecture by
-changing --target_os (see "ck list os"):
+changing the value of `--target_os` (see `ck list os`):
 ```
 $ ck install package:lib-caffe-bvlc-master-cpu-android --target_os=android21-arm
 ```
 
-CK should detect available Android NDK and start building all dependencies
+CK should detect the available Android NDK and start building all dependencies
 including Caffe itself.
 
-If build finished successfully, you can then try to compile image classification
-example as following:
+If the build finishes successfully, you can compile the image classification example as follows:
 ```
 $ ck compile --speed program:caffe-classification --target_os=android21-arm64
 ```
 
-TODO: we need to be able to run classification on Android via CK 
-     (for now you need to manually copy all files to /data/local/tmp via adb).
+**TODO:** We need to be able to run classification on Android via CK 
+     (for now you need to manually copy all files to `/data/local/tmp` via `adb`).
 
-TODO: we need to add selection of different ABI to CK pipeline, not just default ones (via OS module)!
+**TODO:** We need to add selection of different ABIs to CK pipeline, not just the default ones (via OS module).
 
-Please, send your feedback (problems or success) to http://groups.google.com/group/collective-knowledge .
+Please send your feedback to http://groups.google.com/group/collective-knowledge .
