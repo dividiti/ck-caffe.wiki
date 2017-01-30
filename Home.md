@@ -10,7 +10,7 @@ please help us improve it via [CK mailing list](https://groups.google.com/forum/
  * Developer website: [dividiti](http://dividiti.com)
  * Collective knowledge: [website](http://cKnowledge.org), [documentation](http://github.com/ctuning/ck/wiki), [public repo](http://cKnowledge.org/repo)
 
-* [[Installation|Installation]]
+* [[Unified cross-platform installation via CK|Installation]]
 
 * [Contacts](http://dividiti.com)
 
