@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-# Introduction and conventions
+= Introduction and conventions =
 
 [Collective Knowledge Framework](https://github.com/ctuning/ck) allows us to 
 automate and customize installation of Caffe across different platforms
@@ -9,61 +9,61 @@ including Linux, Windows, Android (see [portable CK workflows](https://github.co
 Note that in this guide, shell commands prefixed with `'$'` should be run as user,
 whereas commands prefixed with `'#'` should be run as root (or as user with `'sudo'`).
 
-# Configuring hardware
-## CUDA-based devices on Linux
+= Configuring hardware =
+== CUDA-based devices on Linux ==
 
-## OpenCL-based Intel devices on Linux
+== OpenCL-based Intel devices on Linux ==
 
-## OpenCL-based Intel devices on Windows
+== OpenCL-based Intel devices on Windows ==
 
-## ARM-based odroid 
+== ARM-based odroid ==
 
-## Raspberry Pi 3
+== Raspberry Pi 3 ==
 
-# Installing software dependencies for Caffe
-## Ubuntu target
+= Installing software dependencies for Caffe =
+== Ubuntu target ==
 
-## Windows target
+== Windows target ==
 
-## Android target (Linux host)
+== Android target (Linux host) ==
 
-## Android target (Windows host)
+== Android target (Windows host) ==
 
-# Installing CK
+= Installing CK =
 
-# Installing Caffe packages with different dependencies 
+= Installing Caffe packages with different dependencies via CK =
 
-## Caffe BVLC CPU (Linux, Windows, Android)
+== Caffe BVLC CPU (Linux, Windows, Android) ==
 
-## Caffe BVLC CUDA (Linux)
+== Caffe BVLC CUDA (Linux) ==
 
-## Caffe BVLC CUDA+cuDNN (Linux)
+== Caffe BVLC CUDA+cuDNN (Linux) ==
 
-## Caffe BVLC OpenCL+ViennaCL (Linux, Windows)
+== Caffe BVLC OpenCL+ViennaCL (Linux, Windows) ==
 
-## Caffe BVLC OpenCL+clBLAS (Linux)
+== Caffe BVLC OpenCL+clBLAS (Linux) ==
 
-## Caffe BVLC OpenCL+clBLAST (Linux, Android)
+== Caffe BVLC OpenCL+clBLAST (Linux, Android) ==
 
-## Caffe BVLC OpenCL+libDNN (Linux, Windows)
+== Caffe BVLC OpenCL+libDNN (Linux, Windows) ==
 
-## Caffe BVLC OpenCL+libDNN+CUDA (Linux)
+== Caffe BVLC OpenCL+libDNN+CUDA (Linux) ==
 
-## Caffe BVLC OpenCL+libDNN+clBLAS (Linux)
+== Caffe BVLC OpenCL+libDNN+clBLAS (Linux) ==
 
-## Caffe BVLC OpenCL+libDNN+clBLAST (Linux, Android)
+== Caffe BVLC OpenCL+libDNN+clBLAST (Linux, Android) ==
 
-## Caffe NVIDIA CUDA (Linux)
+== Caffe NVIDIA CUDA (Linux) ==
 
-## Caffe NVIDIA cuDNN (Linux)
+== Caffe NVIDIA cuDNN (Linux) ==
 
-## Caffe NVIDIA FP16 CUDA (Linux)
+== Caffe NVIDIA FP16 CUDA (Linux) ==
 
-## Caffe NVIDIA FP16 cuDNN (Linux)
+== Caffe NVIDIA FP16 cuDNN (Linux) ==
 
-## Caffe NVIDIA FP16 EMU CUDA (Linux)
+== Caffe NVIDIA FP16 EMU CUDA (Linux) ==
 
-## Caffe NVIDIA FP16 EMU cuDNN (Linux)
+== Caffe NVIDIA FP16 EMU cuDNN (Linux) ==
 
 
 
