@@ -1,10 +1,72 @@
 &#91; [[Home|Home]] &#93;
 
-# Introduction
+# Introduction and conventions
 
 [Collective Knowledge Framework](https://github.com/ctuning/ck) allows us to 
 automate and customize installation of Caffe across different platforms
 including Linux, Windows, Android (see [portable CK workflows](https://github.com/ctuning/ck/wiki/Portable-workflows) for more details). 
+
+Note that in this guide, shell commands prefixed with `'$'` should be run as user,
+whereas commands prefixed with `'#'` should be run as root (or as user with `'sudo'`).
+
+# Configuring hardware
+## CUDA-based devices on Linux
+
+## OpenCL-based Intel devices on Linux
+
+## OpenCL-based Intel devices on Windows
+
+## ARM-based odroid 
+
+## Raspberry Pi 3
+
+# Installing software dependencies for Caffe
+## Ubuntu target
+
+## Windows target
+
+## Android target (Linux host)
+
+## Android target (Windows host)
+
+# Installing CK
+
+# Installing Caffe packages with different dependencies 
+
+## Caffe BVLC CPU (Linux, Windows, Android)
+
+## Caffe BVLC CUDA (Linux)
+
+## Caffe BVLC CUDA+cuDNN (Linux)
+
+## Caffe BVLC OpenCL+ViennaCL (Linux, Windows)
+
+## Caffe BVLC OpenCL+clBLAS (Linux)
+
+## Caffe BVLC OpenCL+clBLAST (Linux, Android)
+
+## Caffe BVLC OpenCL+libDNN (Linux, Windows)
+
+## Caffe BVLC OpenCL+libDNN+CUDA (Linux)
+
+## Caffe BVLC OpenCL+libDNN+clBLAS (Linux)
+
+## Caffe BVLC OpenCL+libDNN+clBLAST (Linux, Android)
+
+## Caffe NVIDIA CUDA (Linux)
+
+## Caffe NVIDIA cuDNN (Linux)
+
+## Caffe NVIDIA FP16 CUDA (Linux)
+
+## Caffe NVIDIA FP16 cuDNN (Linux)
+
+## Caffe NVIDIA FP16 EMU CUDA (Linux)
+
+## Caffe NVIDIA FP16 EMU cuDNN (Linux)
+
+
+
 
 [[Ubuntu|Installation_Ubuntu]]
 
