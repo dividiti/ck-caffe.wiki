@@ -1,5 +1,7 @@
 &#91; [[Home|Home]] &#93;
 
+[[Installation_Ubuntu|Ubuntu]]
+
 # Installing CK-Caffe
 
 Before installing CK-Caffe on the target system, several libraries and programs
