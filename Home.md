@@ -9,7 +9,7 @@ please help us improve it via [CK mailing list](https://groups.google.com/forum/
 * Introduction
  * Collective knowledge: [website](http://cKnowledge.org), [documentation](http://github.com/ctuning/ck/wiki), [public repo](http://cKnowledge.org/repo)
 
-* [[Installation|Installation]]
+* [[Installation|Installation (Linux,Windows,Android)]]
 
 * [Contacts](http://dividiti.com)
 
