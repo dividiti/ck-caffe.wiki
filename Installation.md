@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-[[Installation_Ubuntu|Ubuntu]]
+[[Ubuntu|Installation_Ubuntu]]
 
 # Installing CK-Caffe
 
