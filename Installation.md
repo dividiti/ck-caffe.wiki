@@ -1,5 +1,11 @@
 &#91; [[Home|Home]] &#93;
 
+# Introduction
+
+[Collective Knowledge Framework](https://github.com/ctuning/ck) allows us to 
+automate and customize installation of Caffe across different platforms
+including Linux, Windows, Android (see [portable CK workflows](https://github.com/ctuning/ck/wiki/Portable-workflows) for more details). 
+
 [[Ubuntu|Installation_Ubuntu]]
 
 # Installing CK-Caffe
