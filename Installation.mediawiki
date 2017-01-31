@@ -80,9 +80,11 @@ You may also want to install optional productivity dependencies:
 
 == Gentoo target ==
 
-See [[detailed Gentoo installation|Installation_Linux#gentoo-installing-deps]]
+See [[Installation_Linux#gentoo-installing-deps|detailed Gentoo installation]].
 
 == Yocto target ==
+
+See [[Installation_Linux#yocto-installing-deps|detailed Yocto installation]].
 
 == Windows target ==
 
