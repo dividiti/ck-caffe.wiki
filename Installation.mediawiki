@@ -7,8 +7,10 @@
 [https://github.com/ctuning/ck Collective Knowledge Framework (CK)] helps us
 automate and customize installation of Caffe using different compilers,
 libraries (openBLAS, clBLAS, clBLAST, ViennaCL, libDNN, cuBLAS, cuDNN),
-run-time (CPU,CUDA,OpenCL), models (AlexNet, GoogleNet, SqueezeNet) 
-across different hardware and OS (Linux, Windows, Android). 
+run-time (CPU,CUDA,OpenCL) and models (AlexNet, GoogleNet, SqueezeNet) 
+across different hardware (GPUs from NVIDIA, Intel, ARM, Qualcomm, 
+odroid, Raspberry Pi 3, Chromebooks, Android-based mobile phones and tablets)
+and OS (Linux, Windows, Android). 
 CK also helps us quickly prototype various platform-independent experimental 
 workflows via unified JSON API. See [https://github.com/ctuning/ck/wiki CK wiki] 
 and [https://github.com/ctuning/ck/wiki/Portable-workflows portable CK workflows] 
@@ -143,7 +145,7 @@ CK helps automatically rebuild and run various experimental scenarios
 on a given platform in a unified way. Next we will demonstrate
 how to time various models or perform image classification using CK-Caffe.
 
-== Linux and Windows ==
+== Linux ==
 
 In order to time some model (AlexNet, GoogleNet, SqueezeNet) 
 using Caffe CPU version just type 
@@ -155,11 +157,6 @@ $ ck run program:caffe-time
 CK will normally pick up all installed dependencies on your host OS, 
 download and install missing ones, ask you when there is more than once 
 choice available, run timing scenario and return all times in JSON.
-
-'''Note that on Windows CK will need to download ~600Mb of various sources 
-to automatically rebuild all dependencies including OpenCV, Boost, HDF5, etc -
-it may take 10-40 minutes to complete the whole build depending 
-on your host machine.'''
 
 See other Caffe scenarios available via
 ```
@@ -186,6 +183,23 @@ via
 ```
 $ ck run program:caffe
 ```
+
+Note that if you machine does not have much memory (odroid, Raspberry Pi),
+you may need to install a given package first while reducing number of parallel jobs
+to 1 or 2 during build as following:
+```
+$ ck install package:lib-caffe-bvlc-master-cpu-universal --env.CK_HOST_CPU_NUMBER_OF_PROCESSORS=1
+```
+
+== Windows ==
+
+CK allows you to install Caffe in exactly the same way as descried above for Linux.
+
+
+The only note is that on Windows CK will need to download ~600Mb of various sources 
+to automatically rebuild all dependencies including OpenCV, Boost, HDF5, etc -
+it may take 10-40 minutes to complete the whole build depending 
+on your host machine.'''
 
 == Android ==
 
@@ -228,63 +242,39 @@ $ ck install package:{caffemodel name}
 
 = Installing Caffe packages with different dependencies via CK =
 
-== Caffe BVLC CPU (Linux, Windows, Android) ==
+== CPU version (Linux, Windows, Android) ==
 
-== Caffe BVLC CUDA (Linux) ==
+== OpenCL version ==
 
-== Caffe BVLC CUDA+cuDNN (Linux) ==
+=== Caffe BVLC OpenCL+ViennaCL (Linux, Windows) ===
 
-== Caffe BVLC OpenCL+ViennaCL (Linux, Windows) ==
+=== Caffe BVLC OpenCL+clBLAS (Linux) ===
 
-== Caffe BVLC OpenCL+clBLAS (Linux) ==
+=== Caffe BVLC OpenCL+clBLAST (Linux, Android) ===
 
-== Caffe BVLC OpenCL+clBLAST (Linux, Android) ==
+=== Caffe BVLC OpenCL+libDNN (Linux, Windows) ===
 
-== Caffe BVLC OpenCL+libDNN (Linux, Windows) ==
+=== Caffe BVLC OpenCL+libDNN+clBLAS (Linux) ===
 
-== Caffe BVLC OpenCL+libDNN+CUDA (Linux) ==
+=== Caffe BVLC OpenCL+libDNN+clBLAST (Linux, Android) ===
 
-== Caffe BVLC OpenCL+libDNN+clBLAS (Linux) ==
+== CUDA version ==
 
-== Caffe BVLC OpenCL+libDNN+clBLAST (Linux, Android) ==
+=== Caffe BVLC CUDA (Linux) ===
 
-== Caffe NVIDIA CUDA (Linux) ==
+=== Caffe BVLC CUDA+cuDNN (Linux) ===
 
-== Caffe NVIDIA cuDNN (Linux) ==
+=== Caffe NVIDIA CUDA (Linux) ===
 
-== Caffe NVIDIA FP16 CUDA (Linux) ==
+=== Caffe NVIDIA cuDNN (Linux) ===
 
-== Caffe NVIDIA FP16 cuDNN (Linux) ==
+=== Caffe NVIDIA FP16 CUDA (Linux) ===
 
-== Caffe NVIDIA FP16 EMU CUDA (Linux) ==
+=== Caffe NVIDIA FP16 cuDNN (Linux) ===
 
-== Caffe NVIDIA FP16 EMU cuDNN (Linux) ==
+=== Caffe NVIDIA FP16 EMU CUDA (Linux) ===
 
-
-
-## Building Caffe for Android
-
-We have provided all packages needed to build Caffe for Android (e.g. used in our [Android demo application](https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments) to crowd-benchmark
-and crowd-tune Caffe across diverse hardware).
-
-Normally, you should be able to build the CPU version of Caffe for ARM64 using a single CK command:
-```
-$ ck install package:lib-caffe-bvlc-master-cpu-android --target_os=android21-arm64
-```
-
-You can target older version of ARM or other micro-architecture by
-changing the value of `--target_os` (see `ck list os`):
-```
-$ ck install package:lib-caffe-bvlc-master-cpu-android --target_os=android21-arm
-```
-
-CK should detect the available Android NDK and start building all dependencies
-including Caffe itself.
-
-If the build finishes successfully, you can compile the image classification example as follows:
-```
-$ ck compile --speed program:caffe-classification --target_os=android21-arm64
-```
+=== Caffe NVIDIA FP16 EMU cuDNN (Linux) ===
 
 
 = Feedback =
