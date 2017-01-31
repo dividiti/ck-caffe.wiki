@@ -193,9 +193,8 @@ $ ck install package:lib-caffe-bvlc-master-cpu-universal --env.CK_HOST_CPU_NUMBE
 
 CK allows you to install Caffe in exactly the same way as descried above for Linux.
 
-
-The only note is that on Windows CK will need to download ~600Mb of various sources 
-to automatically rebuild all dependencies including OpenCV, Boost, HDF5, etc -
+The only note is that  CK will need to download ~600Mb of various sources 
+to automatically rebuild all dependencies on Windows including OpenCV, Boost, HDF5, etc -
 it may take 10-40 minutes to complete the whole build depending 
 on your host machine.'''
 
