@@ -2,7 +2,7 @@
 
 = Introduction and conventions =
 
-[Collective Knowledge Framework](https://github.com/ctuning/ck) helps
+[https://github.com/ctuning/ck Collective Knowledge Framework] helps
 automate and customize installation of Caffe using different compilers,
 libraries (openBLAS, clBLAS, clBLAST, ViennaCL, libDNN, cuBLAS, cuDNN)
 and run-time (CPU,CUDA,OpenCL) across different hardware
