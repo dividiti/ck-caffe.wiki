@@ -2,26 +2,51 @@
 
 = Introduction and conventions =
 
-[Collective Knowledge Framework](https://github.com/ctuning/ck) allows us to 
-automate and customize installation of Caffe across different platforms
-including Linux, Windows, Android (see [portable CK workflows](https://github.com/ctuning/ck/wiki/Portable-workflows) for more details). 
+[Collective Knowledge Framework](https://github.com/ctuning/ck) helps
+automate and customize installation of Caffe using different compilers,
+libraries (openBLAS, clBLAS, clBLAST, ViennaCL, libDNN, cuBLAS, cuDNN)
+and run-time (CPU,CUDA,OpenCL) across different hardware
+and OS (Linux, Windows, Android). See [https://github.com/ctuning/ck/wiki CK wiki] 
+and [https://github.com/ctuning/ck/wiki/Portable-workflows portable CK workflows] 
+for more details about CK concepts. 
 
 Note that in this guide, shell commands prefixed with `'$'` should be run as user,
 whereas commands prefixed with `'#'` should be run as root (or as user with `'sudo'`).
 
 = Configuring hardware =
-== CUDA-based devices on Linux ==
 
-== OpenCL-based Intel devices on Linux ==
+== CUDA-based devices ==
 
-== OpenCL-based Intel devices on Windows ==
+If you do not yet have CUDA installed, we suggest you to install the latest GPGPU driver
+and CUDA for your device and OS from [https://developer.nvidia.com/cuda-downloads NVIDIA website].
+
+== OpenCL-based devices ==
+
+=== Intel CPU/GPU (Linux) ===
+
+We tested Caffe OpenCL branch on experimental Ubuntu 17.04 with kernel version > 4.7
+(to avoid kernel recompilation). You can download latest OpenCL drivers from 
+[https://software.intel.com/en-us/articles/opencl-drivers#latest_linux_driver Intel website]. 
+Please, follow [https://software.intel.com/file/533569/download instructions] carefully!
+
+Then download and install Intel OpenCL SDK [https://software.intel.com/en-us/intel-opencl/download here].
+
+=== Intel CPU/GPU (Windows) ===
+
+Normally, your latest GPU driver should support OpenCL. You just need
+to download and install [https://software.intel.com/en-us/intel-opencl/download Intel OpenCL SDK].
 
 == ARM-based odroid ==
 
-== Raspberry Pi 3 ==
+If you would like to use OpenCL, you need to download and install [http://malideveloper.arm.com/resources/sdks/mali-opencl-sdk MALI OpenCL SDK]
 
 = Installing software dependencies for Caffe =
+
 == Ubuntu target ==
+
+== Gentoo target ==
+
+== Yocto target ==
 
 == Windows target ==
 

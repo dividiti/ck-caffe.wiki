@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-# Installing CK-Caffe
+# Installing CK-Caffe on Linux
 
 Before installing CK-Caffe on the target system, several libraries and programs
 should be installed. So far, instructions for the following Linux flavours are
@@ -363,36 +363,6 @@ $ python -c "import ck.kernel as ck; print (ck.__version__)"
 V1.8.2dev
 ```
 
-## Building Caffe for Android
+## Feedback
 
-CK automates building of workflows and packages (like CMake but written in Python and driven via a JSON API).
-We have provided all packages needed to build Caffe for Android (e.g. used in our [Android demo application](https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments) to crowd-benchmark
-and crowd-tune Caffe across diverse hardware).
-
-CK supports both the [Google NDK](https://developer.android.com/ndk/index.html) and the [CrystaX NDK](https://www.crystax.net/en/android/ndk) which you need  to download and unzip in your home directory.
-
-Normally, you should be able to build the CPU version of Caffe for ARM64 using a single CK command:
-```
-$ ck install package:lib-caffe-bvlc-master-cpu-android --target_os=android21-arm64
-```
-
-You can target older version of ARM or other micro-architecture by
-changing the value of `--target_os` (see `ck list os`):
-```
-$ ck install package:lib-caffe-bvlc-master-cpu-android --target_os=android21-arm
-```
-
-CK should detect the available Android NDK and start building all dependencies
-including Caffe itself.
-
-If the build finishes successfully, you can compile the image classification example as follows:
-```
-$ ck compile --speed program:caffe-classification --target_os=android21-arm64
-```
-
-**TODO:** We need to be able to run classification on Android via CK 
-     (for now you need to manually copy all files to `/data/local/tmp` via `adb`).
-
-**TODO:** We need to add selection of different ABIs to CK pipeline, not just the default ones (via OS module).
-
-Please send your feedback to http://groups.google.com/group/collective-knowledge .
+Please send your comments and feedback to http://groups.google.com/group/collective-knowledge .
