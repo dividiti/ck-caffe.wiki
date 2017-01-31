@@ -156,6 +156,11 @@ CK will normally pick up all installed dependencies on your host OS,
 download and install missing ones, ask you when there is more than once 
 choice available, run timing scenario and return all times in JSON.
 
+'''Note that on Windows CK will need to download ~600Mb of various sources 
+to automatically rebuild all dependencies including OpenCV, Boost, HDF5, etc -
+it may take 10-40 minutes to complete the whole build depending 
+on your host machine.'''
+
 See other Caffe scenarios available via
 ```
 $ ck search program:caffe*
@@ -184,21 +189,22 @@ $ ck run program:caffe
 
 == Android ==
 
-CK allows to retarget builds using shared OS descriptions. You can find
-the ones related to Android via
+CK allows to easily retarget builds using shared OS descriptions. 
+You can find the ones related to Android via
 ```
 $ ck list os:android*
 ```
 
 You can then compile Caffe classification example with all dependencies 
-for Android target (we use CK OS "android21-arm64" for Samsung S7) via
+for an Android target (we use CK OS "android21-arm64" for Samsung S7) via
 ```
 $ ck compile program:caffe-classification --target_os=android21-arm64
 ```
 
-Note that CK will will need to download ~600Mb of packages to automatically 
-rebuild all dependencies including OpenCV, Boost, etc, and may take 
-10-40 minutes to complete the build depending on your host machine.
+Note that CK will need to download ~600Mb of various sources 
+to automatically rebuild all dependencies including OpenCV, Boost, etc -
+it may take 10-40 minutes to complete the whole build depending 
+on your host machine.
 
 If you device is connected to your host OS via adb, you can then run
 this scenario (CK will automatically copy all necessary binary files,
