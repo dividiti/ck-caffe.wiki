@@ -8,6 +8,8 @@ please help us improve it via [CK mailing list](https://groups.google.com/forum/
 
 * Introduction
  * Collective knowledge: [website](http://cKnowledge.org), [documentation](http://github.com/ctuning/ck/wiki), [public repo](http://cKnowledge.org/repo)
+ * Collaborative optimization concept: ([ARM TechCon'16 talk](http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems), [ARM TechCon'16 demo](https://github.com/ctuning/ck/wiki/Demo-ARM-TechCon'16), [DATE'16](http://tinyurl.com/zyupd5v), [CPC'15](http://arxiv.org/abs/1506.06256)).
+ * Other DNN engines univied by CK: ([CK-TensorFlow](https://github.com/dividiti/ck-tensorflow), [CK-TinyDNN](https://github.com/ctuning/ck-tiny-dnn), [Android app for DNN crowd-benchmarking and crowd-tuning](https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments), * [CK-powered ARM workload automation](https://github.com/ctuning/ck-wa))
 
 * [[Installation (Linux,Windows,Android)|Installation]]
 
