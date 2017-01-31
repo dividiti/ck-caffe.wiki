@@ -79,7 +79,7 @@ You may also want to install optional productivity dependencies:
               matplotlib scikit-image scikit-learn pyyaml
 ```
 
-See [[Installation_Linux#ubuntu-installing-deps|detailed Ununtu installation]] (if needed).
+See [[Installation_Linux#ubuntu-installing-deps|detailed Ubuntu installation]] (if needed).
 
 
 == Gentoo target ==
@@ -100,7 +100,7 @@ Download and install the following tools:
 
 * Microsoft Visual Studio and Microsoft SDK (we tested Caffe with Visual Studio 2015 x64): [https://www.visualstudio.com link] (there is free community edition)
 
-* MinGW W64 GCC (to compile OpenBLAS): you can get it from [https://sourceforge.net/projects/mingw-w64 SourceForge]
+* MinGW W64 GCC (to compile OpenBLAS): [https://sourceforge.net/projects/mingw-w64 link]
 
 * CMake: [https://cmake.org/download link]
 
@@ -108,10 +108,22 @@ Download and install the following tools:
 
 Download and install:
 
-* [https://developer.android.com/studio/index.html Android command line tools]
-* [https://developer.android.com/ndk/downloads/index.html Android NDK] - we compile Caffe for Android with GCC 4.9.x, however some packages can also be compiled with CLANG.
+* [https://developer.android.com/studio/index.html Android command line tools].
+* [https://developer.android.com/ndk/downloads/index.html Android NDK] - we compile Caffe for Android with GCC 4.9.x, however some packages can already be compiled with CLANG.
 
 = Installing CK =
+
+The simplest way to install CK is via PIP:
+```
+# pip install ck
+```
+
+You can test that it's installed correctly via
+```
+$ ck version
+```
+
+For advanced installation, please refer to [https://github.com/ctuning/ck CK readme]
 
 = Installing Caffe packages with different dependencies via CK =
 
