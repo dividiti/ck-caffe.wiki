@@ -94,19 +94,22 @@ See [[Installation_Linux#yocto-installing-deps|detailed Yocto installation]].
 
 Download and install the following tools:
 
-* Git: https://git-for-windows.github.io
+* Git: [https://git-for-windows.github.io link]
 
-* Anaconda scientific Python (2.7+ or 3.4+): https://www.continuum.io/downloads#_windows
+* Anaconda scientific Python (2.7+ or 3.4+): [https://www.continuum.io/downloads#_windows link]
 
-* Microsoft Visual Studio and Microsoft SDK (we tested Caffe with Visual Studio 2015 x64) 
+* Microsoft Visual Studio and Microsoft SDK (we tested Caffe with Visual Studio 2015 x64): [https://www.visualstudio.com link] (there is free community edition)
 
-* MinGW W64 GCC (to compile OpenBLAS - you can get it from https://sourceforge.net/projects/mingw-w64)
+* MinGW W64 GCC (to compile OpenBLAS): you can get it from [https://sourceforge.net/projects/mingw-w64 SourceForge]
 
-* CMake (https://cmake.org/download)
+* CMake: [https://cmake.org/download link]
 
-== Android target (Linux host) ==
+== Android target (Linux or Windows host) ==
 
-== Android target (Windows host) ==
+Download and install:
+
+* [https://developer.android.com/studio/index.html Android command line tools]
+* [https://developer.android.com/ndk/downloads/index.html Android NDK] - we compile Caffe for Android with GCC 4.9.x, however some packages can also be compiled with CLANG.
 
 = Installing CK =
 
