@@ -117,7 +117,7 @@ Download and install:
 * [https://developer.android.com/studio/index.html Android command line tools].
 * [https://developer.android.com/ndk/downloads/index.html Android NDK] - we compile Caffe for Android with GCC 4.9.x, however some packages can already be compiled with CLANG.
 
-= Installing CK =
+= Installing CK and CK-Caffe =
 
 The simplest way to install CK is via PIP:
 ```
@@ -131,9 +131,7 @@ $ ck version
 
 For advanced installation, please check [https://github.com/ctuning/ck CK readme].
 
-= Setting up CK-Caffe repo =
-
-You can now set up CK-Caffe repository with all dependencies simply via
+You can now install CK-Caffe repository with all dependencies simply via
 
 ```
 $ ck pull repo --url=https://github.com/dividiti/ck-caffe
