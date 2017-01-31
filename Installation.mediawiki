@@ -137,7 +137,7 @@ You can now set up CK-Caffe repository with all dependencies simply via
 $ ck pull repo --url=https://github.com/dividiti/ck-caffe
 ```
 
-= Timing Caffe via CK =
+= Automatically building and running Caffe via CK =
 
 CK helps automatically rebuild and run various experimental scenarios
 on a given platform in a unified way. Next we will demonstrate
@@ -177,9 +177,10 @@ $ ck compile program:caffe-time-opencl
 
 Finally, you can run caffe front-end with multiple command line options
 via
+
 ```
-ck run program:caffe
-``` 
+$ ck run program:caffe
+```
 
 == Android ==
 
