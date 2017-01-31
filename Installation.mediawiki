@@ -62,20 +62,21 @@ Then you can install Caffe dependencies (note that you can also build latest Ope
 
 ```
 # apt install libboost-all-dev \
-    libgflags-dev libgoogle-glog-dev \
-    libhdf5-serial-dev \
-    liblmdb-dev libleveldb-dev \
-    libprotobuf-dev \
-    protobuf-compiler \
-    libsnappy-dev \
-    libopencv-dev \
-    protobuf 
+              libgflags-dev libgoogle-glog-dev \
+              libhdf5-serial-dev \
+              liblmdb-dev libleveldb-dev \
+              libprotobuf-dev \
+              protobuf-compiler \
+              libsnappy-dev \
+              libopencv-dev \
+              protobuf 
 ```
 
 You may also want to install optional productivity dependencies:
 
 ```
-# apt install libatlas-base-dev jupyter pandas numpy scipy matplotlib scikit-image scikit-learn pyyaml
+# apt install libatlas-base-dev jupyter pandas numpy scipy \
+              matplotlib scikit-image scikit-learn pyyaml
 ```
 
 == Gentoo target ==
