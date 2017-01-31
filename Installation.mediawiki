@@ -241,39 +241,151 @@ $ ck install package:{caffemodel name}
 
 == CPU version (Linux, Windows, Android) ==
 
+There is one universal CK package available to install CPU version across all OS:
+
+```
+$ ck install package:lib-caffe-bvlc-master-cpu-universal (--target_os={CK OS name})
+```
+
 == OpenCL version ==
+
+If your GPGPU does not support unified memory (ARM Mali), 
+you need to install packages with the following option:
+```
+$ ck install package:{CK package name} --env.DISABLE_DEVICE_HOST_UNIFIED_MEMORY=ON
+```
+
+For example, to install Caffe opencl for Samsung S7 as following:
+```
+$ ck install package:lib-caffe-bvlc-opencl-libdnn-clblast-universal --target_os=android21-arm64 --env.DISABLE_DEVICE_HOST_UNIFIED_MEMORY=ON
+```
+
+On odroid you need to install package with the extra flag to avoid memory overflow:
+```
+$ ck install package:lib-caffe-bvlc-opencl-libdnn-clblast-universal--env.DISABLE_DEVICE_HOST_UNIFIED_MEMORY=ON --env.CK_HOST_CPU_NUMBER_OF_PROCESSORS=2
+
+```
+
+Also note that JIT compilation of Caffe OpenCL kernels may take a considerable amount of time
+(~1 minute) thus dramatically slowing down scenarios. You can speed up this process by setting
+up cache for OpenCL kernels using environment variable 'VIENNACL_CACHE_PATH'. You will
+need to pass it explicitly when running Caffe scenarios via CK on Android device as following:
+```
+$ ck run program:caffe-classification --target_os=android21-arm64 --env.VIENNA_CACHE_PATH=/data/local/tmp/ocl-cache-
+```
+
+We plan to improve, automate and speed up OpenCL kernel caching in the future.
 
 === Caffe BVLC OpenCL+ViennaCL (Linux, Windows) ===
 
+```
+$ ck install package:lib-caffe-bvlc-opencl-viennacl-universal
+```
+
 === Caffe BVLC OpenCL+clBLAS (Linux) ===
+
+```
+$ ck install package:lib-caffe-bvlc-opencl-clblas
+```
+
+''TBD: should be converted to universal CK installer''
 
 === Caffe BVLC OpenCL+clBLAST (Linux, Android) ===
 
+```
+$ ck install package:lib-caffe-bvlc-opencl-clblast-universal (--target_os={CK OS name})
+```
+
+''TBD: currently has a few issues when compiling on Windows - help appreciated!''
+
 === Caffe BVLC OpenCL+libDNN (Linux, Windows) ===
+
+```
+$ ck install package:lib-caffe-bvlc-opencl-libdnn-viennacl-universal
+```
 
 === Caffe BVLC OpenCL+libDNN+clBLAS (Linux) ===
 
+```
+$ ck install package:lib-caffe-bvlc-opencl-libdnn-clblas
+```
+
+''TBD: should be converted to universal CK installer''
+
 === Caffe BVLC OpenCL+libDNN+clBLAST (Linux, Android) ===
+
+
+```
+$ ck install package:lib-caffe-bvlc-opencl-libdnn-clblast-universal (--target_os={CK OS name})
+```
 
 == CUDA version ==
 
 === Caffe BVLC CUDA (Linux) ===
 
+```
+$ ck install package:lib-caffe-bvlc-master-cuda
+```
+
+''TBD: should be converted to universal CK installer''
+
 === Caffe BVLC CUDA+cuDNN (Linux) ===
+
+```
+$ ck install package:lib-caffe-bvlc-master-cudnn
+```
+
+''TBD: should be converted to universal CK installer''
 
 === Caffe NVIDIA CUDA (Linux) ===
 
+```
+$ ck install package:lib-caffe-nvidia-0.15-cuda
+```
+
+''TBD: should be converted to universal CK installer''
+
 === Caffe NVIDIA cuDNN (Linux) ===
+
+```
+$ ck install package:lib-caffe-nvidia-0.15-cudnn
+```
+
+''TBD: should be converted to universal CK installer''
 
 === Caffe NVIDIA FP16 CUDA (Linux) ===
 
+```
+$ ck install package:lib-caffe-nvidia-fp16-cuda
+```
+
+''TBD: should be converted to universal CK installer''
+
 === Caffe NVIDIA FP16 cuDNN (Linux) ===
+
+```
+$ ck install package:lib-caffe-nvidia-fp16-cudnn
+```
+
+''TBD: should be converted to universal CK installer''
 
 === Caffe NVIDIA FP16 EMU CUDA (Linux) ===
 
+```
+$ ck install package:lib-caffe-nvidia-fp16-emu-cuda
+```
+
+''TBD: should be converted to universal CK installer''
+
 === Caffe NVIDIA FP16 EMU cuDNN (Linux) ===
 
+```
+$ ck install package:lib-caffe-nvidia-fp16-emu-cudnn
+```
+
+''TBD: should be converted to universal CK installer''
 
 = Feedback =
 
+Note that it's an on-going and heavily evolving community project. 
 Please send your questions, comments and any other feedback to http://groups.google.com/group/collective-knowledge .
