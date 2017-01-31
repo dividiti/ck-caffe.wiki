@@ -4,8 +4,14 @@
 
 = Introduction and conventions =
 
-[https://github.com/ctuning/ck Collective Knowledge Framework (CK)] helps us
-automate and customize installation of Caffe using different compilers,
+After getting tired of spending too much of our time not on 
+research but on ad-hoc reinstallation of Caffe with all dependencies, 
+we decided to clean up and automate this process using 
+[http://github.com/ctuning/ck Collective Knowledge Framework (CK)].
+
+[[https://cKnowledge.org/images/ai-cloud-resize.png]]
+
+CK helps automate and customize installation of Caffe using different compilers,
 libraries (openBLAS, clBLAS, clBLAST, ViennaCL, libDNN, cuBLAS, cuDNN),
 run-time (CPU,CUDA,OpenCL) and models (AlexNet, GoogleNet, SqueezeNet) 
 across different hardware (GPUs from NVIDIA, Intel, ARM, Qualcomm, 
