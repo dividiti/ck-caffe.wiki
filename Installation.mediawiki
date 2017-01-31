@@ -20,6 +20,12 @@ whereas commands prefixed with `'#'` should be run as root (or as user with `'su
 If you do not yet have CUDA installed, we suggest you to install the latest GPGPU driver
 and CUDA for your device and OS from [https://developer.nvidia.com/cuda-downloads NVIDIA website].
 
+On NVIDIA's Tegra platform and Ubuntu, you can install optimized OpenCV 
+either via [https://developer.nvidia.com/embedded/jetpack JetPack] or via apt:
+```
+# apt install libopencv4tegra-dev
+```
+
 == OpenCL-based devices ==
 
 === Intel CPU/GPU (Linux) ===
@@ -36,7 +42,7 @@ Then download and install Intel OpenCL SDK [https://software.intel.com/en-us/int
 Normally, your latest GPU driver should support OpenCL. You just need
 to download and install [https://software.intel.com/en-us/intel-opencl/download Intel OpenCL SDK].
 
-== ARM-based odroid ==
+=== ARM Mali ===
 
 If you would like to use OpenCL, you need to download and install [http://malideveloper.arm.com/resources/sdks/mali-opencl-sdk MALI OpenCL SDK]
 
@@ -44,7 +50,37 @@ If you would like to use OpenCL, you need to download and install [http://malide
 
 == Ubuntu target ==
 
+You need to install the following common dependencies:
+
+```
+# apt install python-dev python-pip git wget unzip \
+              coreutils build-essential make cmake \
+
+```
+
+Then you can install Caffe dependencies (note that you can also build latest OpenCV and BOOST via CK if needed):
+
+```
+# apt install libboost-all-dev \
+    libgflags-dev libgoogle-glog-dev \
+    libhdf5-serial-dev \
+    liblmdb-dev libleveldb-dev \
+    libprotobuf-dev \
+    protobuf-compiler \
+    libsnappy-dev \
+    libopencv-dev \
+    protobuf 
+```
+
+You may also want to install optional productivity dependencies:
+
+```
+# apt install libatlas-base-dev jupyter pandas numpy scipy matplotlib scikit-image scikit-learn pyyaml
+```
+
 == Gentoo target ==
+
+See [[detailed Gentoo installation|Installation_Linux#gentoo-installing-deps]]
 
 == Yocto target ==
 
