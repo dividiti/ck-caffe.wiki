@@ -92,6 +92,18 @@ See [[Installation_Linux#yocto-installing-deps|detailed Yocto installation]].
 
 == Windows target ==
 
+Download and install the following tools:
+
+* Git: https://git-for-windows.github.io
+
+* Anaconda scientific Python (2.7+ or 3.4+): https://www.continuum.io/downloads#_windows
+
+* Microsoft Visual Studio and Microsoft SDK (we tested Caffe with Visual Studio 2015 x64) 
+
+* MinGW W64 GCC (to compile OpenBLAS - you can get it from https://sourceforge.net/projects/mingw-w64)
+
+* CMake (https://cmake.org/download)
+
 == Android target (Linux host) ==
 
 == Android target (Windows host) ==
