@@ -224,6 +224,12 @@ libraries, models, and images to your device) via
 $ ck run program:caffe-classification --target_os=android21-arm64
 ```
 
+Note that above workflow helps us automatically build various scenarios 
+for our [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments Android app] 
+to let users to participate in collaborative DNN optimization
+(crowd-benchmarking and crowd-tuning)
+and share results via [http://cKnowledge.org/repo public CK repo].
+
 = Installing different models =
 
 We prepackaged different models to let users automatically install them via CK.
