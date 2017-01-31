@@ -302,7 +302,7 @@ $ ck install package:lib-caffe-bvlc-opencl-clblas
 
 ''TBD: should be converted to universal CK installer''
 
-=== Caffe BVLC OpenCL+clBLAST (Linux, Android) ===
+=== Caffe BVLC OpenCL+CLBlast (Linux, Android) ===
 
 ```
 $ ck install package:lib-caffe-bvlc-opencl-clblast-universal (--target_os={CK OS name})
@@ -324,7 +324,7 @@ $ ck install package:lib-caffe-bvlc-opencl-libdnn-clblas
 
 ''TBD: should be converted to universal CK installer''
 
-=== Caffe BVLC OpenCL+libDNN+clBLAST (Linux, Android) ===
+=== Caffe BVLC OpenCL+libDNN+CLBlast (Linux, Android) ===
 
 
 ```
