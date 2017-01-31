@@ -7,7 +7,7 @@ please help us improve it via [CK mailing list](https://groups.google.com/forum/
 We are cleaning up DNN design and optimization chaos
 using Collective Knowledge Framework!
 
-[[https://cKnowledge.org/images/ai-cloud-resize.png]]
+[[http://cKnowledge.org/images/ai-cloud-resize.png]]
 
 * [Latest news](http://cknowledge.org Collective Knowledge website)
 
