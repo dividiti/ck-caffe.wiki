@@ -79,6 +79,9 @@ You may also want to install optional productivity dependencies:
               matplotlib scikit-image scikit-learn pyyaml
 ```
 
+See [[Installation_Linux#ubuntu-installing-deps|detailed Ununtu installation (if needed)]].
+
+
 == Gentoo target ==
 
 See [[Installation_Linux#gentoo-installing-deps|detailed Gentoo installation]].
