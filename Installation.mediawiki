@@ -12,10 +12,10 @@ we decided to clean up and automate this process using
 [[http://cKnowledge.org/images/ai-cloud-resize.png]]
 
 CK helps automate and customize installation of Caffe using different compilers,
-libraries (openBLAS, clBLAS, clBLAST, ViennaCL, libDNN, cuBLAS, cuDNN),
-run-time (CPU,CUDA,OpenCL) and models (AlexNet, GoogleNet, SqueezeNet) 
+libraries (openBLAS, clBLAS, CLBlast, ViennaCL, libDNN, cuBLAS, cuDNN),
+run-time (CPU, CUDA, OpenCL) and models (AlexNet, GoogleNet, SqueezeNet) 
 across different hardware (GPUs from NVIDIA, Intel, ARM, Qualcomm, 
-odroid, Raspberry Pi 3, Chromebooks, Android-based mobile phones and tablets)
+Odroid XU4, Raspberry Pi 3, Chromebooks, Android-based mobile phones and tablets)
 and OS (Linux, Windows, Android). 
 CK also helps us quickly prototype various platform-independent experimental 
 workflows via unified JSON API. See [https://github.com/ctuning/ck/wiki CK wiki] 
@@ -70,7 +70,7 @@ You need to install the following common dependencies:
 
 ```
 
-Then you can install Caffe dependencies (note that you can also build latest OpenCV and BOOST via CK if needed):
+Then you can install Caffe dependencies (note that you can also build latest OpenCV and Boost via CK if needed):
 
 ```
 # apt install libboost-all-dev \
