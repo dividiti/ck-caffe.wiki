@@ -4,9 +4,9 @@
 
 = Introduction and conventions =
 
-After getting tired of spending too much of our time not on 
-research but on ad-hoc reinstallation of Caffe with all dependencies, 
-we decided to clean up and automate this process using 
+After getting tired of spending too much time on ad-hoc reinstallation 
+of Caffe with all dependencies across ever changing software
+and hardware stacks, we decided to clean up and automate this process using 
 [http://github.com/ctuning/ck Collective Knowledge Framework (CK)].
 
 [[http://cKnowledge.org/images/ai-cloud-resize.png]]

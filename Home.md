@@ -4,8 +4,9 @@ CK-Caffe Documentation
 _This framework and documentation is continuously updated -
 please help us improve it via [CK mailing list](https://groups.google.com/forum/#!forum/collective-knowledge)_
 
-We are cleaning up DNN design and optimization chaos
-using Collective Knowledge Framework!
+We are gradually cleaning up DNN design and optimization chaos
+using Collective Knowledge Framework with the help
+of the community.
 
 [[http://cKnowledge.org/images/ai-cloud-resize.png]]
 
