@@ -289,6 +289,12 @@ need to pass it explicitly when running Caffe scenarios via CK on Android device
 $ ck run program:caffe-classification --target_os=android21-arm64 --env.VIENNA_CACHE_PATH=/data/local/tmp/ocl-cache-
 ```
 
+When preparing Caffe to run on Intel GPU, you may want to turn on Intel Spatial engine 
+by adding ''--env.USE_INTEL_SPATIAL=ON'' when installing package, i.e.
+```
+$ ck install package:lib-caffe-bvlc-opencl-libdnn-clblast-universal --env.INTEL_SPATIAL=ON
+```
+
 We plan to improve, automate and speed up OpenCL kernel caching in the future.
 
 === Caffe BVLC OpenCL+ViennaCL (Linux, Windows) ===
