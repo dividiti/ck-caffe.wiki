@@ -126,6 +126,8 @@ Download and install:
 * [https://developer.android.com/studio/index.html Android command line tools].
 * [https://developer.android.com/ndk/downloads/index.html Android NDK] - we compile Caffe for Android with GCC 4.9.x, however some packages can already be compiled with CLANG.
 
+'''Note: we can build Caffe with standard GCC 4.9.x but LLVM still fails: see this [https://github.com/dividiti/ck-caffe/issues/50 note]'''.
+
 = Installing CK and CK-Caffe =
 
 The simplest way to install CK is via PIP:
@@ -233,9 +235,9 @@ libraries, models, and images to your device) via
 $ ck run program:caffe-classification --target_os=android21-arm64
 ```
 
-Note that above workflow helps us automatically build various scenarios 
+Note that we use above workflow to build various scenarios 
 for our [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments Android app] 
-to let users to participate in collaborative DNN optimization
+to let users participate in collaborative DNN optimization
 (crowd-benchmarking and crowd-tuning)
 and share results via [http://cKnowledge.org/repo public CK repo].
 
