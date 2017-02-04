@@ -6,14 +6,6 @@ Please, see [http://cKnowledge.org/ai cKnowledge.org/ai] for more details about 
 
 = Introduction and conventions =
 
-After getting tired of spending too much time on ad-hoc re-installation 
-of Caffe and other DNN frameworks with all dependencies across ever 
-changing software and hardware stacks instead of research, 
-we decided to clean up, systematize and automate this process using 
-[http://github.com/ctuning/ck Collective Knowledge Framework (CK)].
-
-[[http://cKnowledge.org/images/ai-cloud-resize.png]]
-
 CK helps automate and customize installation of Caffe using different compilers,
 libraries (openBLAS, clBLAS, CLBlast, ViennaCL, libDNN, cuBLAS, cuDNN),
 run-time (CPU, CUDA, OpenCL) and models (AlexNet, GoogleNet, SqueezeNet) 
