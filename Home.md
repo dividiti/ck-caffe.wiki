@@ -4,9 +4,15 @@ CK-Caffe Documentation
 _This framework and documentation is continuously updated -
 please help us improve it via [CK mailing list](https://groups.google.com/forum/#!forum/collective-knowledge)_
 
-We are gradually cleaning up DNN design and optimization chaos
-using Collective Knowledge Framework with the help
-of the community (see [http://cKnowledge.org/ai cKnowledge.org/ai] for details).
+We need to have easily customizable Caffe builds via JSON API 
+to be able to plug it to our framework for collaborative
+benchmarking and optimization of workloads across diverse
+inputs and hardware provided by volunteers 
+(see [http://cKnowledge.org/ai project page], [http://cKnowledge.org/repo live repo]
+and papers [https://arxiv.org/abs/1506.06256 1], 
+[https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:maZDTaKrznsC 2], 
+[https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC 3] 
+for more details).
 
 [[http://cKnowledge.org/images/ai-cloud-resize.png]]
 
