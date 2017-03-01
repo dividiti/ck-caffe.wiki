@@ -272,6 +272,13 @@ $ ck install package:{CK package name} --env.DISABLE_DEVICE_HOST_UNIFIED_MEMORY=
 ```
 
 For example, to install OpenCL Caffe for Samsung S7 use the following:
+
+```
+$ ck install package:lib-caffe-bvlc-opencl-clblast-universal --target_os=android21-arm64 --env.DISABLE_DEVICE_HOST_UNIFIED_MEMORY=ON
+```
+
+or with libdnn (sometimes doesn't compile due to latest changes in Caffe)
+
 ```
 $ ck install package:lib-caffe-bvlc-opencl-libdnn-clblast-universal --target_os=android21-arm64 --env.DISABLE_DEVICE_HOST_UNIFIED_MEMORY=ON
 ```
