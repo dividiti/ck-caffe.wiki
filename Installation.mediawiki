@@ -122,7 +122,7 @@ Download and install the following tools or unzip them to %USERPROFILE%\CK-TOOLS
 
 == Android target (Linux or Windows host) ==
 
-Download and install:
+Download and install or unzip to CK-TOOLS sub-directory in your home directory (CK will automatically detect them):
 
 * [https://developer.android.com/studio/index.html Android command line tools].
 * [https://developer.android.com/ndk/downloads/index.html Android NDK] - we compile Caffe for Android with GCC 4.9.x, however some packages can already be compiled with CLANG.
