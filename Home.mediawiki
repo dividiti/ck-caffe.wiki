@@ -20,7 +20,7 @@ for more details).
 ** Other DNN engines with JSON API for customized builds via CK: [https://github.com/dividiti/ck-tensorflow CK-TensorFlow], [https://github.com/ctuning/ck-tiny-dnn CK-TinyDNN], [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments Android app for DNN crowd-benchmarking and crowd-tuning]
 ** [https://github.com/ctuning/ck-wa CK-powered ARM workload automation]
 
-* [[Installation|''Customized Caffe builds via CK for Linux,Windows and Android'']]
+* '''[[Installation|Customized Caffe builds via CK for Linux,Windows and Android]]'''
 
 * [http://dividiti.com Contact us]
 
