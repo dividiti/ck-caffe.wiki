@@ -291,14 +291,6 @@ $ ck install package:lib-caffe-bvlc-opencl-clblast-universal --env.DISABLE_DEVIC
 
 ```
 
-Also note that JIT compilation of Caffe OpenCL kernels may take a considerable amount of time
-(~1 minute) thus dramatically slowing down scenarios. You can speed up this process by setting
-up cache for OpenCL kernels using environment variable 'VIENNACL_CACHE_PATH'. You will
-need to pass it explicitly when running Caffe scenarios via CK on Android device as following:
-```
-$ ck run program:caffe-classification --target_os=android21-arm64 --env.VIENNA_CACHE_PATH=/data/local/tmp/ocl-cache-
-```
-
 When preparing Caffe to run on Intel GPU, you may want to turn on Intel Spatial engine 
 by adding ''--env.USE_INTEL_SPATIAL=ON'' when installing related packages, i.e.
 ```
