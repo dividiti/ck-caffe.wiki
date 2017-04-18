@@ -112,8 +112,6 @@ Download and install the following tools or unzip them to %USERPROFILE%\CK-TOOLS
 
 * Anaconda scientific Python (2.7+ or 3.4+): [https://www.continuum.io/downloads#_windows link]
 
-* CMake: [https://cmake.org/download link]
-
 * Perl: [http://strawberryperl.com (needed for OpenBLAS)]
 
 * MinGW W64 GCC to compile OpenBLAS (we tested GCC 6.3 x64): [https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/6.3.0/threads-posix/seh/x86_64-6.3.0-release-posix-seh-rt_v5-rev1.7z/download link (you will need 7z to unzip this file)]
