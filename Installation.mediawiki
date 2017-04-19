@@ -61,9 +61,13 @@ Then download and install Intel OpenCL SDK [https://software.intel.com/en-us/int
 Your latest GPU driver should normally support OpenCL. You just need
 to download and install the [https://software.intel.com/en-us/intel-opencl/download Intel OpenCL SDK].
 
-=== ARM Mali ===
+=== ARM Mali GPU ===
 
 To use OpenCL on supported developments boards with ARM Mali GPUs, you should download [http://malideveloper.arm.com/resources/drivers/arm-mali-midgard-gpu-user-space-drivers/ user-space binary drivers] and place them in a directory where CK can find them (e.g. `/usr/lib').
+
+=== Qualcomm Adreno GPU ===
+
+Download and install drivers and SDK from [https://developer.qualcomm.com/software/adreno-gpu-sdk/gpu this page].
 
 = Installing software dependencies for Caffe =
 
