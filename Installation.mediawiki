@@ -406,6 +406,16 @@ $ ck install package:lib-caffe-nvidia-fp16-emu-cudnn
 
 ''TBD: should be converted to universal CK installer''
 
+= Troubleshooting =
+
+== OpenBLAS ==
+
+Installation of OpenBLAS can fail on some platforms if their CPU is not properly identified.
+In such cases you can force specific CPU (for example AMD BARCELONA) as following:
+```
+ $ ck install package:lib-openblas-0.2.19-universal --env.OPENBLAS_TARGET=BARCELONA
+```
+
 = Feedback =
 
 Note that it's an on-going and heavily evolving community project. 
