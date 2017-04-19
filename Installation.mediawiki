@@ -16,7 +16,7 @@ for more details).
 CK helps automate and customize installation of Caffe using different compilers,
 libraries (openBLAS, clBLAS, CLBlast, ViennaCL, libDNN, cuBLAS, cuDNN),
 run-time (CPU, CUDA, OpenCL) and models (AlexNet, GoogleNet, SqueezeNet) 
-across different hardware (GPUs from NVIDIA, Intel, ARM, Qualcomm, 
+across different hardware (GPUs from NVIDIA, Intel, ARM, AMD, Qualcomm, 
 Odroid XU3/4, Raspberry Pi 3, Chromebooks, Android-based mobile phones and tablets)
 and OS (Linux, Windows, Android). 
 CK also helps us quickly prototype various platform-independent experimental 
@@ -41,6 +41,11 @@ either via [https://developer.nvidia.com/embedded/jetpack JetPack] or via apt:
 ```
 
 == OpenCL-based devices ==
+
+=== AMD GPU ===
+
+We tested Caffe OpenCL branch on Windows 10 with OpenCL driver as a part of the Catalyst software.
+Please, check [http://support.amd.com/en-us/kb-articles/Pages/OpenCL2-Driver.aspx this page] with the installation details. 
 
 === Intel CPU/GPU (Linux) ===
 
