@@ -98,7 +98,7 @@ Then you can install Caffe dependencies (note that you can also build latest Ope
 You may also want to install optional productivity dependencies:
 
 ```
-# apt install libatlas-base-dev 
+# apt install libatlas-base-dev python-opencv
 # pip install jupyter pandas numpy scipy \
               matplotlib scikit-image scikit-learn pyyaml
 ```
