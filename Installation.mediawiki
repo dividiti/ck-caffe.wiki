@@ -276,9 +276,16 @@ You can then install any of them via
 ```
 $ ck install package:{caffemodel name}
 ```
-= Installing python support via CK =
+= Installing Python support via CK =
 
-You can build any of the above Caffe packages with Python support by setting flag --env.CAFFE_BUILD_PYTHON=ON, i.e.
+First, you need to install all Python pre-requisites:
+```
+pip install jupyter pandas numpy scipy \
+              matplotlib scikit-image scikit-learn pyyaml \
+              protobuf
+```
+
+You can then build any of the above Caffe packages with Python support by setting flag --env.CAFFE_BUILD_PYTHON=ON, i.e.
 ```
 $ ck install package:lib-caffe-bvlc-master-cpu-universal --env.CAFFE_BUILD_PYTHON=ON
 ```
