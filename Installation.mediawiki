@@ -100,7 +100,8 @@ You may also want to install optional productivity dependencies:
 ```
 # apt install libatlas-base-dev python-opencv
 # pip install jupyter pandas numpy scipy \
-              matplotlib scikit-image scikit-learn pyyaml
+              matplotlib scikit-image scikit-learn pyyaml \
+              protobuf
 ```
 
 See [[Installation_Linux#ubuntu-installing-deps|detailed Ubuntu installation]] (if needed).
