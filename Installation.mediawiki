@@ -264,6 +264,30 @@ You can then install any of them via
 $ ck install package:{caffemodel name}
 ```
 
+= Installing different models =
+
+We prepackaged different models to let users automatically install them via CK.
+You can see already available ones via:
+```
+$ ck list package:caffemodel*
+```
+
+You can then install any of them via
+```
+$ ck install package:{caffemodel name}
+```
+= Installing python support via CK =
+
+You can build any of the above Caffe packages with Python support by setting flag --env.CAFFE_BUILD_PYTHON=ON, i.e.
+```
+$ ck install package:lib-caffe-bvlc-master-cpu-universal --env.CAFFE_BUILD_PYTHON=ON
+```
+
+You can then use Caffe from Python while setting up all necessary dependencies via CK as following:
+
+```
+$ ck xset env tags=lib,caffe && . ./tmp-ck-env.bat && ipython2
+```
 = Installing Caffe packages with different dependencies via CK =
 
 == CPU version (Linux, Windows, Android) ==
