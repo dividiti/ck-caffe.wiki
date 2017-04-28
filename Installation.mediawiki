@@ -467,6 +467,8 @@ You can install pre-compiled packages simply as following:
  $ ck install package:lib-caffe-bvlc-opencl-libdnn-viennacl-bin-win
 ```
 
+Pre-built CK packages are available [http://cKnowledge.org/packages here].
+
 You can then participate in DNN crowd-benchmarking using your machine as following:
 ```
 $ ck crowdbench caffe --user={any ID only if you want to identify your contributions} --env.CK_CAFFE_BATCH_SIZE=1
