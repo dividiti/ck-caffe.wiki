@@ -448,6 +448,30 @@ $ ck install package:lib-caffe-nvidia-fp16-emu-cudnn
 
 ''TBD: should be converted to universal CK installer''
 
+= Packaging Caffe library and binaries for distribution =
+
+== Windows ==
+
+It is now possible to prepare Caffe package with pre-built library and binaries via CK as following:
+```
+ $ ck distribution:lib-caffe-bvlc-master-cpu-universal
+ $ ck distribution:lib-caffe-bvlc-opencl-libdnn-viennacl-universal
+```
+
+We prepared two Caffe packages (CPU and OpenCL) for Windows to let users participate
+in DNN crowd-benchmarking without installing compilers and many dependencies.
+You can install pre-compiled packages simply as following:
+
+```
+ $ ck install package:lib-caffe-bvlc-master-cpu-bin-win
+ $ ck install package:lib-caffe-bvlc-opencl-libdnn-viennacl-bin-win
+```
+
+You can then participate in DNN crowd-benchmarking using your machine as following:
+```
+$ ck crowdbench caffe --user={any ID only if you want to identify your contributions} --env.CK_CAFFE_BATCH_SIZE=1
+```
+
 = Troubleshooting =
 
 == OpenBLAS ==
