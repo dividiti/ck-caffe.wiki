@@ -3,8 +3,8 @@ please help us improve it via [https://groups.google.com/forum/#!forum/collectiv
 
 We need to have easily customizable Caffe builds via JSON API 
 to be able to plug it to our framework for collaborative
-benchmarking and optimization of workloads across diverse
-inputs and hardware provided by volunteers 
+experimentation, benchmarking and optimization of workloads 
+across diverse inputs and hardware provided by volunteers 
 (see [http://cKnowledge.org/ai project page], [http://cKnowledge.org/repo live repo]
 and papers [https://arxiv.org/abs/1506.06256 1], 
 [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:maZDTaKrznsC 2], 
