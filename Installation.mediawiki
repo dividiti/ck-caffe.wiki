@@ -207,7 +207,7 @@ Note that if you machine does not have much memory (Odroid, Raspberry Pi),
 you may first need to install a given package while reducing the number of parallel build jobs
 to 1-2 as follows:
 ```
-$ ck install package:lib-caffe-bvlc-master-cpu-universal --env.CK_HOST_CPU_NUMBER_OF_PROCESSORS=1
+$ ck install package --tags=lib,caffe,vcpu --env.CK_HOST_CPU_NUMBER_OF_PROCESSORS=1
 ```
 
 == Windows ==
