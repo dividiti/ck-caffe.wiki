@@ -382,6 +382,18 @@ $ ck install package:lib-caffe-bvlc-opencl-libdnn-clblas
 $ ck install package:lib-caffe-bvlc-opencl-libdnn-clblast-universal (--target_os={CK OS name})
 ```
 
+=== Caffe BVLC OpenCL+ACL (Linux) ===
+
+You can install [https://github.com/OAID/caffeOnACL Caffe with ARM Compute Library] and test it as following:
+
+
+```
+$ ck install package --tags=armcl,vopencl --env.USE_EMBEDDED_KERNELS=ON --env.USE_NEON=ON --env.ASSERTS=ON --env.WERROR=ON
+$ ck install package --tags=lib,caffe,varmcl
+$ ck compile program:caffe-classification-opencl-armcl
+$ ck run program:caffe-classification-opencl-armcl
+```
+
 == CUDA version ==
 
 === Caffe BVLC CUDA (Linux) ===
