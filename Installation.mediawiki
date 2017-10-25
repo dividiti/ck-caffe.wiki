@@ -119,15 +119,14 @@ See [[Installation_Linux#yocto-installing-deps|detailed Yocto installation]].
 
 Download and install the following tools or unzip them to %USERPROFILE%\CK-TOOLS (to be automatically detected by CK):
 
-* Git: [https://git-for-windows.github.io link (please select to install Unix commands too - will be needed by OpenBLAS!)]
-
+* Git: [https://git-for-windows.github.io link]
 * Anaconda scientific Python (2.7+ or 3.4+): [https://www.continuum.io/downloads#_windows link]
+* Microsoft Visual Studio and Microsoft SDK (we tested free Visual Studio 2015 and 2017 x64 Community Edition; do not forget to select "Desktop development with C++" to install C++ compiler): [https://www.visualstudio.com link]
+
+During installation, CK will also automatically install:
 
 * Perl: [http://strawberryperl.com (needed for OpenBLAS)]
-
 * MinGW W64 GCC to compile OpenBLAS (we tested GCC 6.3 x64): [https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/6.3.0/threads-posix/seh/x86_64-6.3.0-release-posix-seh-rt_v5-rev1.7z/download link (you will need 7z to unzip this file)]
-
-* Microsoft Visual Studio and Microsoft SDK (we tested free Visual Studio 2015 x64 Community Edition and Visual Studio 2017 x64 Community Edition; do not forget to select "Desktop development with C++" to install C++ compiler): [https://www.visualstudio.com link]
 
 == Android target (Linux or Windows host) ==
 
