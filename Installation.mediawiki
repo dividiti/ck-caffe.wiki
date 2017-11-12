@@ -250,6 +250,23 @@ to let users participate in collaborative DNN optimization
 (crowd-benchmarking and crowd-tuning)
 and share results via [http://cKnowledge.org/repo public CK repo].
 
+== Raspberry Pi ==
+
+If you are getting build errors in which the compiler is being
+killed, it is likely that the compiler is running out of memory
+(especially if you are on Raspberry Pi 1, 2 or Zero, which have
+less than 1GB of RAM), this can often be rectified by increasing
+the swapfile size on the Pi by editing the file
+/etc/dphys-swapfile and changing the line CONF_SWAPSIZE=100
+to CONF_SWAPSIZE=1024, then running:
+
+```
+ sudo vim /etc/dphys-swapfile
+
+ sudo /etc/init.d/dphys-swapfile stop
+ sudo /etc/init.d/dphys-swapfile start
+```
+
 = Installing different models =
 
 We prepackaged different models to let users automatically install them via CK.
