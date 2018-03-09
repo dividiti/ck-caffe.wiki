@@ -160,8 +160,18 @@ $ ck pull repo --url=https://github.com/dividiti/ck-caffe
 = Automatically building and running Caffe via CK =
 
 CK helps automatically rebuild and run various experimental scenarios
-on a given platform in a unified way. Next we will demonstrate
-how to time various models or perform image classification using CK-Caffe.
+on a given platform in a unified way. 
+
+By default, CK installs different versions of different packages to the {HOME}/CK-TOOLS directory.
+However it may be more convenient to install packages to CK "env" entries to be able to find
+and even delete them similar to virtual env. You can tell CK to install packages to CK entries
+as following:
+
+```
+ $ ck set kernel var.install_to_env=yes
+```
+
+Next we will demonstrate how to time various models or perform image classification using CK-Caffe.
 
 == Linux ==
 
