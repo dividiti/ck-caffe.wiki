@@ -309,7 +309,9 @@ $ ck install package:lib-caffe-bvlc-master-cpu-universal --env.CAFFE_BUILD_PYTHO
 You can then use Caffe from Python while setting up all necessary dependencies via CK as following:
 
 ```
-$ ck xset env tags=lib,caffe && . ./tmp-ck-env.bat && ipython2
+ $ ck virtual env --tags=lib,caffe
+ $ ipython
+
 ```
 = Installing Caffe packages with different dependencies via CK =
 
