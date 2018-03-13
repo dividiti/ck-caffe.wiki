@@ -320,7 +320,7 @@ You can then use Caffe from Python while setting up all necessary dependencies v
 
 ```
  $ ck virtual env --tags=lib,caffe
- $ ipython
+ $ python -c 'import caffe' && echo 'Caffe for Python seems to be healthy'
 
 ```
 = Installing Caffe packages with different dependencies via CK =
