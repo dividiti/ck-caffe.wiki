@@ -115,6 +115,15 @@ See [[Installation_Linux#gentoo-installing-deps|detailed Gentoo installation]].
 
 See [[Installation_Linux#yocto-installing-deps|detailed Yocto installation]].
 
+== MacOSX target (experimental) ==
+
+* Visit [https://brew.sh brew.sh] to install `brew` if you don't have it already
+
+* Use `brew` to install certain common dependencies that will be later autodetected and used by CK:
+```
+# brew install wget cmake llvm\@5 gcc\@6 snappy
+```
+
 == Windows target ==
 
 Download and install the following tools or unzip them to %USERPROFILE%\CK-TOOLS (to be automatically detected by CK):
