@@ -139,9 +139,32 @@ Download and install or unzip to CK-TOOLS sub-directory in your home directory (
 
 = Installing CK and CK-Caffe =
 
-The simplest way to install CK is via PIP:
+The minimal installation requires:
+
+* Python 2.7 or 3.3+ (limitation is mainly due to unitests)
+* Git command line client.
+
+== Linux/MacOS ==
+
+You can install CK in your local user space simply as following:
+
 ```
-# pip install ck
+$ git clone http://github.com/ctuning/ck
+$ export PATH=$PWD/ck/bin:$PATH
+
+```
+
+== Windows ==
+
+First you need to download and install a few dependencies from the following sites:
+
+* Git: https://git-for-windows.github.io
+* Minimal Python: https://www.python.org/downloads/windows
+
+You can then install CK as following:
+```
+ $ git clone https://github.com/ctuning/ck.git ck
+ $ set PATH={CURRENT PATH}\ck\bin;%PATH%
 ```
 
 You can test that it's installed correctly via
@@ -149,7 +172,7 @@ You can test that it's installed correctly via
 $ ck version
 ```
 
-For advanced installation, please check [https://github.com/ctuning/ck CK readme].
+For advanced installation, please check [https://github.com/ctuning/ck/wiki/Installation CK readme].
 
 You can now install CK-Caffe repository with all dependencies simply via
 
