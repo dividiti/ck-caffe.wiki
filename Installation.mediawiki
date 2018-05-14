@@ -163,6 +163,12 @@ $ export PATH=$PWD/ck/bin:$PATH
 
 ```
 
+or via pip with sudo
+
+```
+# pip install ck
+```
+
 == Windows ==
 
 First you need to download and install a few dependencies from the following sites:
@@ -176,12 +182,19 @@ You can then install CK as following:
  $ set PATH={CURRENT PATH}\ck\bin;%PATH%
 ```
 
+or via pip
+```
+$ pip install ck
+```
+
 You can test that it's installed correctly via
 ```
 $ ck version
 ```
 
-For advanced installation, please check [https://github.com/ctuning/ck/wiki/Installation CK readme].
+For advanced CK installation, please check [https://github.com/ctuning/ck/wiki/Installation CK readme].
+
+== ck-caffe repository ==
 
 You can now install CK-Caffe repository with all dependencies simply via
 
