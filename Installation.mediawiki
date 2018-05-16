@@ -155,7 +155,7 @@ The minimal installation requires:
 
 == Linux/MacOS ==
 
-You can install CK in your local user space simply as following:
+You can install CK in your local user space simply as follows:
 
 ```
 $ git clone http://github.com/ctuning/ck ck-master
@@ -176,7 +176,7 @@ First you need to download and install a few dependencies from the following sit
 * Git: https://git-for-windows.github.io
 * Minimal Python: https://www.python.org/downloads/windows
 
-You can then install CK as following:
+You can then install CK as follows:
 ```
  $ git clone https://github.com/ctuning/ck.git ck-master
  $ set PATH={CURRENT PATH}\ck-master\bin;%PATH%
@@ -211,7 +211,7 @@ on a given platform in a unified way.
 By default, CK installs different versions of different packages to the {HOME}/CK-TOOLS directory.
 However it may be more convenient to install packages to CK "env" entries to be able to find
 and even delete them similar to virtual env. You can tell CK to install packages to CK entries
-as following:
+as follows:
 
 ```
  $ ck set kernel var.install_to_env=yes
@@ -362,7 +362,7 @@ You can then build any of the above Caffe packages with Python support by settin
 $ ck install package:lib-caffe-bvlc-master-cpu-universal --env.CAFFE_BUILD_PYTHON=ON
 ```
 
-You can then use Caffe from Python while setting up all necessary dependencies via CK as following:
+You can then use Caffe from Python while setting up all necessary dependencies via CK as follows:
 
 ```
  $ ck virtual env --tags=lib,caffe
@@ -458,7 +458,7 @@ $ ck install package:lib-caffe-bvlc-opencl-libdnn-clblast-universal (--target_os
 
 === Caffe BVLC OpenCL+ACL (Linux) ===
 
-You can install [https://github.com/OAID/caffeOnACL Caffe with ARM Compute Library] and test it as following:
+You can install [https://github.com/OAID/caffeOnACL Caffe with ARM Compute Library] and test it as follows:
 
 
 ```
@@ -538,7 +538,7 @@ $ ck install package:lib-caffe-nvidia-fp16-emu-cudnn
 
 == Windows ==
 
-It is now possible to prepare Caffe package with pre-built library and binaries via CK as following:
+It is now possible to prepare Caffe package with pre-built library and binaries via CK as follows:
 ```
  $ ck distribution:lib-caffe-bvlc-master-cpu-universal
  $ ck distribution:lib-caffe-bvlc-opencl-libdnn-viennacl-universal
@@ -546,7 +546,7 @@ It is now possible to prepare Caffe package with pre-built library and binaries 
 
 We prepared two Caffe packages (CPU and OpenCL) for Windows to let users participate
 in DNN crowd-benchmarking without installing compilers and many dependencies.
-You can install pre-compiled packages simply as following:
+You can install pre-compiled packages simply as follows:
 
 ```
  $ ck install package:lib-caffe-bvlc-master-cpu-bin-win
@@ -555,7 +555,7 @@ You can install pre-compiled packages simply as following:
 
 Pre-built CK packages are available [http://cKnowledge.org/packages here].
 
-You can then participate in DNN crowd-benchmarking using your machine as following:
+You can then participate in DNN crowd-benchmarking using your machine as follows:
 ```
 $ ck crowdbench caffe --user={any ID only if you want to identify your contributions} --env.CK_CAFFE_BATCH_SIZE=1
 ```
@@ -565,7 +565,7 @@ $ ck crowdbench caffe --user={any ID only if you want to identify your contribut
 == OpenBLAS ==
 
 Installation of OpenBLAS can fail on some platforms if their CPU is not properly identified.
-In such cases you can force specific CPU (for example AMD BARCELONA) as following:
+In such cases you can force specific CPU (for example AMD BARCELONA) as follows:
 ```
  $ ck install package:lib-openblas-0.2.19-universal --env.OPENBLAS_TARGET=BARCELONA
 ```
