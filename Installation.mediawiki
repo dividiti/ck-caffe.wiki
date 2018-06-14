@@ -357,8 +357,9 @@ pip install jupyter pandas numpy scipy \
               protobuf
 ```
 
-You can then build any of the above Caffe packages with Python support by setting flag --env.CAFFE_BUILD_PYTHON=ON, i.e.
+You can then build any of the above Caffe packages with Python support by setting flag --env.CAFFE_BUILD_PYTHON=ON (you should then use full Boost), i.e.
 ```
+$ ck install package:lib-boost-1.65.1
 $ ck install package:lib-caffe-bvlc-master-cpu-universal --env.CAFFE_BUILD_PYTHON=ON
 ```
 
